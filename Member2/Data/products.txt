@@ -1,0 +1,3 @@
+P101|Wireless Mouse|10
+P102|Keyboard|5
+P103|USB Cable|8
