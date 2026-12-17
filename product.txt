@@ -1,0 +1,2 @@
+P101|Laptop|Electronic|10
+P102|Keyboard|Electronic|15
